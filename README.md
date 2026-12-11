@@ -20,11 +20,17 @@ Sorry I'm late — I woke up on time, then my cat sat on my chest until I agreed
 python main.py
 ```
 
-To test writing the output file locally:
+To verify constraints and save the output artifact locally:
 
 ```sh
-python main.py --output ./entry.txt
+python main.py --check --output ./entry.txt
 ```
+
+## Verification
+
+- Single line, no `\r` or `\n`
+- Strict UTF-8 output (`100` characters, `102` bytes, within the `200`-character limit)
+- Automatically writes `/output/entry.txt` when executed inside the Linux grading sandbox
 
 ---
 
